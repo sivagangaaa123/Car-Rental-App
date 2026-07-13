@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import NavigationBar from './NavigationBar'
 
 const ViewAllCars = () => {
       const [data, changeData] = useState([])
@@ -21,6 +22,7 @@ const ViewAllCars = () => {
   return (
     <div>
 <div>
+    <NavigationBar/>
       <h1><center>View All Cars</center></h1>
       <div className="container">
         <div className="row">
