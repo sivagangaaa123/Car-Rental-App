@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import NavigationBar from './NavigationBar'
 
 const AddCar = () => {
     const[input, changeInput]=useState({
@@ -36,6 +37,7 @@ const AddCar = () => {
 
   return (
     <div>
+        <NavigationBar/>
         <h1><center>Add Car</center></h1>
         <div className="container">
             <div className="row">
